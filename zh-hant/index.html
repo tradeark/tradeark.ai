@@ -1,4 +1,4 @@
-﻿﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh_Hant" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
@@ -12,19 +12,14 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="TradeArk">
     <meta name="twitter:description" content="Run AI trading through a local executor with account scope, policy checks, and operator control.">
-    <link rel="canonical" href="https://tradeark.ai/">
+    <link rel="canonical" href="https://tradeark.ai/zh-hant/">
     <link rel="icon" type="image/png" href="/static/img/tradeark_logo.png">
-    
+
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Custom CSS -->
-    <link href="/static/css/style.css?v=20260626-ops" rel="stylesheet">
-    
-</head>
+<link rel="stylesheet" href="/static/css/studio.css"></head>
 <body>
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg fixed-top">
@@ -33,11 +28,11 @@
                 <img src="/static/img/tradeark_logo.png" alt="TradeArk" height="36" class="me-2">
                 <span class="fw-bold">TradeArk</span>
             </a>
-            
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+            <button class="navbar-toggler" aria-label="產品" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            
+
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item">
@@ -60,11 +55,11 @@
                             <i class="bi bi-download me-1"></i>安裝
                         </a>
                     </li>
-                    
+
                     <!-- Language Dropdown -->
                     <li class="nav-item dropdown ms-3">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
-                            <i class="bi bi-globe2"></i>
+                            <i class="bi bi-globe2"></i> ZH
                         </a>
                         <ul class="dropdown-menu dropdown-menu-end">
                             <li>
@@ -103,100 +98,46 @@
 
     <!-- Main Content -->
     <main>
-<section class="hero-section trade-ops-hero">
-    <div class="hero-screen" aria-hidden="true"></div>
-    <div class="hero-scanline" aria-hidden="true"></div>
-    <div class="container hero-command-layout">
-        <div class="hero-copy">
-            <span class="eyebrow">TradeArk 本地指揮台</span>
-            <h1 class="display-4 fw-bold mb-4">
-                <span class="hero-title-line">TradeArk</span>
-                <span class="hero-title-line">AI 交易，經由你的本機路由</span>
-            </h1>
-            <p class="lead mb-4">讓 AI 智能體連接本地交易介面和 HTTP API。圖表、餘額、持倉和設定都在本地讀取；受保護的交易所寫入請求會先經過具名用戶端、策略閘道和即時看護器，再到達 Binance、OKX、Bybit、Bitget、Gate 或其他受支援交易所。</p>
-            <div class="hero-actions">
-                <a href="#install" class="btn btn-warning btn-lg px-4">
-                    <i class="bi bi-download me-2"></i>安裝詳情
-                </a>
-                <a href="#product-ui" class="btn btn-outline-dark btn-lg px-4">
-                    <i class="bi bi-window-stack me-2"></i>查看產品介面
-                </a>
-            </div>
-        </div>
-        <div class="hero-hud" aria-label="TradeArk 即時狀態預覽">
-            <div class="hud-row">
-                <span>本地節點</span>
-                <strong>127.0.0.1:38182</strong>
-            </div>
-            <div class="hud-row">
-                <span>風控引擎</span>
-                <strong>已啟用</strong>
-            </div>
-            <div class="hud-row hud-row-market">
-                <span>BTC/USDT</span>
-                <strong>$64,820.40</strong>
-                <em>+2.18%</em>
-            </div>
-        </div>
-        <div class="hero-command-strip">
-            <div>
-                <strong>29</strong>
-                <span>HTTP 端點</span>
-            </div>
-            <div>
-                <strong>本地</strong>
-                <span>金鑰保留在本機</span>
-            </div>
-            <div>
-                <strong>策略</strong>
-                <span>交易對、槓桿、名義金額、路由</span>
-            </div>
-        </div>
+<section id="product-ui">
+  <div class="container intro">
+    <div class="pitch">
+      <a class="kicker" href="#ai-risk-control-home"><i class="bi bi-shield-check"></i>AI 風控防火牆</a>
+      <h1>AI 交易， <span>由本機掌控。</span></h1>
+      <p>用一個工作台連接 AI 助理和五家交易所。金鑰保存在本機，訂單送往交易所前，先依你的規則檢查。</p>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="btn btn-warning btn-lg" href="#install"><i class="bi bi-download"></i> 安裝 TradeArk</a>
+        <a class="btn btn-outline-dark btn-lg" href="#ai-risk-control-home">了解功能 <i class="bi bi-arrow-down"></i></a>
+      </div>
+      <small><i class="bi bi-windows"></i> Windows <i class="bi bi-apple"></i> macOS <i class="bi bi-ubuntu"></i> Linux</small>
     </div>
+    <figure class="desk">
+      <figcaption><span><img src="/static/img/tradeark_logo.png" alt=""> TradeArk</span>
+      <small>範例資料</small></figcaption>
+      <div class="quotes">
+        <button type="button" aria-pressed="true" data-asset="0">
+          <b>BTC<span>/USDT</span></b><strong>64,820.40</strong><em>+2.18%</em>
+        </button>
+        <button type="button" aria-pressed="false" data-asset="1">
+          <b>ETH<span>/USDT</span></b><strong>3,412.65</strong><em>+1.37%</em>
+        </button>
+        <button type="button" aria-pressed="false" data-asset="2">
+          <b>SOL<span>/USDT</span></b><strong>147.30</strong><em>−0.92%</em>
+        </button>
+      </div>
+      <div class="chart-head">
+        <strong id="pair">BTC/USDT</strong>
+        <button type="button" data-period="0" aria-pressed="false">15m</button>
+        <button type="button" data-period="1" aria-pressed="true">1h</button>
+        <button type="button" data-period="2" aria-pressed="false">4h</button>
+        <button type="button" data-period="3" aria-pressed="false">1d</button>
+      </div>
+      <svg id="sample-chart" viewBox="0 0 620 262" role="img" aria-label="範例資料"></svg>
+      <div class="desk-foot"><span><i class="bi bi-shield-check"></i> AI 風控防火牆</span><code>127.0.0.1:38182</code></div>
+    </figure>
+  </div>
+  <div class="markets"><div class="container"><span>交易所</span>
+<b>Binance</b><b>OKX</b><b>Bybit</b><b>Bitget</b><b>Gate.io</b>  </div></div>
 </section>
-
-<section id="product-ui" class="py-5 bg-dark-gradient">
-    <div class="container">
-        <div class="skill-spotlight ui-showcase">
-            <div class="row align-items-center g-4 g-lg-5">
-                <div class="col-lg-5">
-                    <span class="badge bg-warning text-dark mb-3 px-3 py-2">產品介面預覽</span>
-                    <h2 class="display-6 fw-bold mb-3">安裝前先看看 TradeArk 的介面</h2>
-                    <p class="lead text-muted mb-4">TradeArk 在 / 提供本地 Web 介面。交易員和 AI 智能體可以在同一個介面中查看圖表、切換 Binance、OKX、Bybit、Bitget、Gate 等受支援交易所、檢查持倉和餘額、運行 AI 自動化、手動下單，並管理批量交易。</p>
-                    <div class="ui-showcase-metrics">
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-graph-up-arrow"></i>
-                            <span>內嵌行情圖表與即時價格資訊</span>
-                        </div>
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-collection-fill"></i>
-                            <span>多帳戶交易與狀態面板</span>
-                        </div>
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-lightning-charge-fill"></i>
-                            <span>下單、止盈止損與批量操作集中在同一個介面中</span>
-                        </div>
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-diagram-3-fill"></i>
-                            <span>一鍵接入交易所，支援 AI 自動化與多帳戶批量交易</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7">
-                    <div class="ui-showcase-frame">
-                        <img
-                            src="/static/img/tradeark-firewall-home.png"
-                            alt="TradeArk 交易介面截圖"
-                            class="img-fluid ui-showcase-image"
-                            loading="lazy"
-                        >
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <section id="ai-risk-control-home" class="py-5">
     <div class="container">
         <div class="text-center mb-5">
@@ -272,7 +213,7 @@
             <span class="risk-flow-arrow" aria-hidden="true">-&gt;</span>
             <span class="risk-flow-node">策略閘道</span>
             <span class="risk-flow-arrow" aria-hidden="true">-&gt;</span>
-            <span class="risk-flow-node">Exchange</span>
+            <span class="risk-flow-node">交易所</span>
             <span class="risk-flow-arrow" aria-hidden="true">-&gt;</span>
             <span class="risk-flow-node">看護器</span>
         </div>
@@ -380,7 +321,7 @@
             <div class="col-lg-6">
                 <div class="install-platform-card h-100">
                     <h4><i class="bi bi-windows text-warning me-2"></i>Windows</h4>
-                    <p class="text-muted">Portable ZIP for the local browser-based trading UI. On first open you can keep the page public or require a username and password every time. No admin rights, registry writes, or auto-start.</p>
+                    <p class="text-muted">Windows 可攜版無需管理員權限，不寫入登錄檔，不自動啟動。首次開啟時可選擇公開存取或使用帳號密碼登入。</p>
                     <div class="d-flex gap-2 flex-wrap mb-3">
                         <a href="https://tradeark.ai/releases/latest/tradeark_windows_portable.zip" class="btn btn-warning"><i class="bi bi-download me-2"></i>下載 Windows 便攜 ZIP 包</a>
                         <span class="badge bg-secondary align-self-center">Windows x64 · 1.0.0+20260826.030721Z</span>
@@ -390,29 +331,29 @@
                         <li>下載並解壓 tradeark_windows_portable.zip</li>
                         <li>打開解壓後的資料夾</li>
                         <li>運行 start_tradeark.bat</li>
-                        <li>Your browser opens the local UI and the first-run access wizard</li>
+                        <li>瀏覽器開啟本機介面，依指引設定存取權限</li>
                     </ol>
                     <p class="text-muted mb-2">如果你更喜歡用腳本安裝到 LocalAppData，請使用這個 PowerShell 輔助腳本：</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">Invoke-WebRequest -Uri https://tradeark.ai/install.ps1 -OutFile "$env:TEMP\tradeark-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\tradeark-install.ps1" -Yes</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
                     <p class="text-muted mb-2">本地介面地址：</p>
                     <div class="code-block mb-4 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">http://127.0.0.1:38182/</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
-                    <p class="text-muted mb-0">This Windows package stays in user space. It does not require admin rights, does not write startup registry entries, and only notifies about new versions. Later you can change Web UI access from Settings &gt; Web UI Access, or reset it from the portable folder with: <code>TradeArk.exe web-ui set-password --username &lt;name&gt;</code></p>
+                    <p class="text-muted mb-0">可攜版只會提示新版本。可在「設定 → Web UI 存取」變更存取方式，或在可攜版目錄中執行以下指令重設密碼。 <code>TradeArk.exe web-ui set-password --username &lt;name&gt;</code></p>
                 </div>
             </div>
             <div class="col-lg-6">
                 <div class="install-platform-card h-100">
                     <h4><i class="bi bi-apple text-warning me-2"></i>macOS</h4>
-                    <p class="text-muted">Menu bar app that installs TradeArk locally and lets you open the trading page or restart the local service with one click. On first open you can leave the page public or protect it with a username and password.</p>
+                    <p class="text-muted">透過選單列應用程式安裝 TradeArk，一鍵開啟交易頁或重新啟動本機服務。首次啟動時可選擇公開存取或設定帳號密碼。</p>
                     <div class="d-flex gap-2 flex-wrap mb-3">
                         <a href="https://tradeark.ai/releases/latest/signal_executor_darwin_arm64.dmg" class="btn btn-warning"><i class="bi bi-download me-2"></i>下載 TradeArk for macOS (.dmg)</a>
                         <a href="https://tradeark.ai/releases/latest/signal_executor_darwin_amd64.dmg" class="btn btn-outline-light"><i class="bi bi-download me-2"></i>下載 Intel DMG</a>
@@ -429,11 +370,11 @@
                     <p class="text-muted mb-2">如果你需要命令列部署或無人值守安裝，也可以繼續使用一行安裝命令：</p>
                     <div class="code-block mb-4 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl -fsSL https://tradeark.ai/install.sh | bash -s -- --non-interactive --skip-credentials --install-service</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
-                    <p class="text-muted mb-0">The command-line install sets up the same local TradeArk service. The app is simply a more convenient desktop way to manage it. If you enable password mode, every browser visit asks you to sign in until you switch back to public access or reset the password from Settings &gt; Web UI Access.</p>
+                    <p class="text-muted mb-0">命令列與桌面應用程式安裝相同的本機服務。啟用密碼模式後，每次存取都需要登入，可在「設定 → Web UI 存取」變更。</p>
                 </div>
             </div>
             <div class="col-lg-6">
@@ -442,7 +383,7 @@
                     <p class="text-muted">執行一條命令，Linux 會下載 TradeArk；首次執行會完成安裝，之後可原地更新既有安裝。第一次開啟時，你可以選擇保持頁面公開，或每次訪問都要求使用者名稱和密碼：</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl -fsSL https://tradeark.ai/install.sh | bash -s -- --non-interactive --skip-credentials --install-service</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -451,51 +392,51 @@
                     <p class="text-muted mb-2">完成後，請確認 TradeArk 正在運行：</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl http://127.0.0.1:38182/health</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
                     <p class="text-muted mb-2">如果你想從另一台裝置打開 TradeArk 頁面，請先在 Linux 防火牆或安全組中放行 TCP 38182 連接埠，然後訪問：</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">http://&lt;server-ip&gt;:38182/</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
-                    <p class="text-muted mb-0">By default, TradeArk uses port 38182 on Linux. The installer tries to set it to start automatically for the current user, and if you do not use root it installs under your user directory. Later you can change Web UI access from Settings &gt; Web UI Access, or reset it from the shell with: <code>tradeark web-ui set-password --username &lt;name&gt;</code></p>
+                    <p class="text-muted mb-0">Linux 預設使用 38182 連接埠。安裝程式會嘗試為目前使用者設定自動啟動，非 root 使用者安裝在個人目錄下。可在「設定 → Web UI 存取」變更存取方式，或執行以下指令重設密碼。 <code>tradeark web-ui set-password --username &lt;name&gt;</code></p>
                 </div>
             </div>
             <div class="col-lg-6">
                 <div class="install-platform-card h-100">
-                    <h4><i class="bi bi-trash3-fill text-warning me-2"></i>Uninstall TradeArk</h4>
-                    <p class="text-muted">Use the uninstall helper when you want to remove the local service, installed binary, and registered local-agent skills. Local data is kept by default so account profiles and settings are not deleted accidentally.</p>
-                    <p class="text-muted mb-2">Linux / macOS command-line uninstall:</p>
+                    <h4><i class="bi bi-trash3-fill text-warning me-2"></i>解除安裝 TradeArk</h4>
+                    <p class="text-muted">解除安裝指令碼會移除本機服務、程式和已註冊的代理技能。預設保留本機帳戶和設定。</p>
+                    <p class="text-muted mb-2">Linux / macOS 解除安裝指令</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl -fsSL https://tradeark.ai/uninstall.sh | bash -s -- --non-interactive</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
-                    <p class="text-muted mb-2">Windows scripted uninstall:</p>
+                    <p class="text-muted mb-2">Windows 解除安裝指令碼</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">Invoke-WebRequest -Uri https://tradeark.ai/uninstall.ps1 -OutFile uninstall.ps1
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1 -Yes</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
-                    <p class="text-muted mb-2">To remove local data as well, add the explicit data-removal flag after you have verified that you no longer need saved settings or profiles:</p>
+                    <p class="text-muted mb-2">以下指令也會刪除本機資料。請先確認不再需要已儲存的設定和帳戶。</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code"># Linux / macOS
 curl -fsSL https://tradeark.ai/uninstall.sh | bash -s -- --non-interactive --remove-data
 
 # Windows
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1 -Yes -RemoveData</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
-                    <p class="text-muted mb-0">The uninstall helper also removes TradeArk skill registrations from Codex, OpenClaw, OpenCode, Claude, and generic local-agent skill folders when those folders exist.</p>
+                    <p class="text-muted mb-0">解除安裝指令碼也會清除 Codex、OpenClaw、OpenCode、Claude 及通用技能目錄中的 TradeArk 註冊資訊。</p>
                 </div>
             </div>
             <div class="col-lg-6">
@@ -510,7 +451,7 @@ POST http://127.0.0.1:38182/cancel-order
 POST http://127.0.0.1:38182/set-tpsl
 POST http://127.0.0.1:38182/cancel-tpsl
 POST http://127.0.0.1:38182/close-all</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="複製" aria-label="複製">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -601,34 +542,29 @@ POST http://127.0.0.1:38182/close-all</pre>
         </div>
         <div class="row g-4">
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>這會把 TradeArk 安裝到我的電腦上嗎？</h5>
+                <details class="faq-card"><summary>這會把 TradeArk 安裝到我的電腦上嗎？</summary>
                     <p class="text-muted">會。安裝程式會把 TradeArk 下載到你的電腦上，並可讓它在背景本地運行，供你的 AI 工具或交易頁面使用。</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>我的交易所 API 密鑰會經過你們的伺服器嗎？</h5>
+                <details class="faq-card"><summary>我的交易所 API 密鑰會經過你們的伺服器嗎？</summary>
                     <p class="text-muted">不會。你的 API 密鑰只保留在你自己的機器上。TradeArk 會在本地讀取它們，並由你的機器直接向交易所發出請求。</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>TradeArk 使用哪個連接埠？</h5>
+                <details class="faq-card"><summary>TradeArk 使用哪個連接埠？</summary>
                     <p class="text-muted">預設使用 38182 連接埠。在同一台機器上打開 http://127.0.0.1:38182/ 。如果要從另一台 Linux 裝置訪問，請先在防火牆中放行該連接埠。</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>可以用密碼保護本地 Web UI 嗎？</h5>
-                    <p class="text-muted">可以。第一次開啟 TradeArk 時，可以選擇保持公開，也可以要求每次訪問都輸入使用者名稱和密碼。之後可在「設定 &gt; Web UI 存取」中切換模式，或使用打包二進位裡的 web-ui set-password 命令重設密碼。</p>
-                </div>
+                <details class="faq-card"><summary>可以用密碼保護本地 Web UI 嗎？</summary>
+                    <p class="text-muted">可以。首次啟動時可選擇公開存取或帳號密碼登入。之後可在「設定 → Web UI 存取」切換，也可用 web-ui set-password 重設密碼。</p>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>啟用 AI 交易時，怎樣做更安全？</h5>
+                <details class="faq-card"><summary>啟用 AI 交易時，怎樣做更安全？</summary>
                     <p class="text-muted">先從 demo 模式開始，真實下單保留人工確認，並在讓 AI 發起真實交易前設定好槓桿和風險限制。</p>
-                </div>
+                </details>
             </div>
         </div>
     </div>
@@ -644,7 +580,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/openclaw-favicon.png" alt="OpenClaw" class="platform-logo-image platform-logo-image--openclaw">
+                        <img src="/static/img/platforms/openclaw-official.svg" alt="OpenClaw" class="platform-logo-image platform-logo-image--openclaw">
                     </div>
                     <h5 class="mb-2">OpenClaw</h5>
                     <p class="text-muted mb-0">本地智能體工作流程可以調用 TradeArk 完成交易所接入、訂單執行和交易自動化。</p>
@@ -653,7 +589,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/claude-code.png" alt="Claude Code" class="platform-logo-image platform-logo-image--claude">
+                        <img src="/static/img/platforms/claude-code-official.png" alt="Claude Code" class="platform-logo-image platform-logo-image--claude">
                     </div>
                     <h5 class="mb-2">Claude Code</h5>
                     <p class="text-muted mb-0">可將 Claude Code 用作本地交易副駕駛，用於研究、手動執行和自動化工作流程。</p>
@@ -662,7 +598,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/codex.svg" alt="Codex" class="platform-logo-image platform-logo-image--codex">
+                        <img src="/static/img/platforms/codex-official.png" alt="Codex" class="platform-logo-image platform-logo-image--codex">
                     </div>
                     <h5 class="mb-2">Codex</h5>
                     <p class="text-muted mb-0">Codex 可以把 TradeArk 用作本地交易網關，用於加密貨幣研究、訂單執行和 AI 交易自動化。</p>
@@ -671,7 +607,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/opencode.png" alt="OpenCode" class="platform-logo-image platform-logo-image--opencode">
+                        <img src="/static/img/platforms/opencode-official.svg" alt="OpenCode" class="platform-logo-image platform-logo-image--opencode">
                     </div>
                     <h5 class="mb-2">OpenCode</h5>
                     <p class="text-muted mb-0">OpenCode 和其他多智能體運行時也可以透過 TradeArk 統一處理加密貨幣交易所操作。</p>
@@ -706,11 +642,11 @@ POST http://127.0.0.1:38182/close-all</pre>
                 <div class="col-md-2 mb-4">
                     <h6>交易所</h6>
                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-muted">OKX</a></li>
-                        <li><a href="#" class="text-muted">Binance</a></li>
-                        <li><a href="#" class="text-muted">Bitget</a></li>
-                        <li><a href="#" class="text-muted">Gate.io</a></li>
-                        <li><a href="#" class="text-muted">Bybit</a></li>
+                        <li><span class="text-muted">OKX</span></li>
+                        <li><span class="text-muted">Binance</span></li>
+                        <li><span class="text-muted">Bitget</span></li>
+                        <li><span class="text-muted">Gate.io</span></li>
+                        <li><span class="text-muted">Bybit</span></li>
                     </ul>
                 </div>
                 <div class="col-md-4 mb-4">
@@ -735,8 +671,5 @@ POST http://127.0.0.1:38182/close-all</pre>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JS (cache busted) -->
-    <script src="/static/js/main.js?v=20260628-copy"></script>
-    
-</body>
+<script src="/static/js/studio.js"></script></body>
 </html>

@@ -1,4 +1,4 @@
-﻿﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
@@ -12,19 +12,14 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="TradeArk">
     <meta name="twitter:description" content="Run AI trading through a local executor with account scope, policy checks, and operator control.">
-    <link rel="canonical" href="https://tradeark.ai/">
+    <link rel="canonical" href="https://tradeark.ai/ja/">
     <link rel="icon" type="image/png" href="/static/img/tradeark_logo.png">
-    
+
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Custom CSS -->
-    <link href="/static/css/style.css?v=20260626-ops" rel="stylesheet">
-    
-</head>
+<link rel="stylesheet" href="/static/css/studio.css"></head>
 <body>
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg fixed-top">
@@ -33,11 +28,11 @@
                 <img src="/static/img/tradeark_logo.png" alt="TradeArk" height="36" class="me-2">
                 <span class="fw-bold">TradeArk</span>
             </a>
-            
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+            <button class="navbar-toggler" aria-label="瑁藉搧" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            
+
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item">
@@ -60,11 +55,11 @@
                             <i class="bi bi-download me-1"></i>Install
                         </a>
                     </li>
-                    
+
                     <!-- Language Dropdown -->
                     <li class="nav-item dropdown ms-3">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
-                            <i class="bi bi-globe2"></i>
+                            <i class="bi bi-globe2"></i> JA
                         </a>
                         <ul class="dropdown-menu dropdown-menu-end">
                             <li>
@@ -103,100 +98,46 @@
 
     <!-- Main Content -->
     <main>
-<section class="hero-section trade-ops-hero">
-    <div class="hero-screen" aria-hidden="true"></div>
-    <div class="hero-scanline" aria-hidden="true"></div>
-    <div class="container hero-command-layout">
-        <div class="hero-copy">
-            <span class="eyebrow">TradeArk Local Command</span>
-            <h1 class="display-4 fw-bold mb-4">
-                <span class="hero-title-line">TradeArk</span>
-                <span class="hero-title-line">AI trading, routed through your machine</span>
-            </h1>
-            <p class="lead mb-4">Run AI agents against a local trading screen and HTTP API. Read charts, balances, positions, and settings locally, then let protected exchange writes pass through named clients, policy gates, and live watchdogs before anything reaches Binance, OKX, Bybit, Bitget, Gate, or other supported exchanges.</p>
-            <div class="hero-actions">
-                <a href="#install" class="btn btn-warning btn-lg px-4">
-                    <i class="bi bi-download me-2"></i>銈ゃ兂銈广儓銉笺儷銇┏绱
-                </a>
-                <a href="#product-ui" class="btn btn-outline-dark btn-lg px-4">
-                    <i class="bi bi-window-stack me-2"></i>View Product UI
-                </a>
-            </div>
-        </div>
-        <div class="hero-hud" aria-label="TradeArk live status preview">
-            <div class="hud-row">
-                <span>LOCAL NODE</span>
-                <strong>127.0.0.1:38182</strong>
-            </div>
-            <div class="hud-row">
-                <span>RISK ENGINE</span>
-                <strong>ARMED</strong>
-            </div>
-            <div class="hud-row hud-row-market">
-                <span>BTC/USDT</span>
-                <strong>$64,820.40</strong>
-                <em>+2.18%</em>
-            </div>
-        </div>
-        <div class="hero-command-strip">
-            <div>
-                <strong>29</strong>
-                <span>HTTP endpoints</span>
-            </div>
-            <div>
-                <strong>Local</strong>
-                <span>Keys stay on this machine</span>
-            </div>
-            <div>
-                <strong>Policy</strong>
-                <span>Symbol, leverage, notional, route</span>
-            </div>
-        </div>
+<section id="product-ui">
+  <div class="container intro">
+    <div class="pitch">
+      <a class="kicker" href="#ai-risk-control-home"><i class="bi bi-shield-check"></i>AI Risk Control</a>
+      <h1>AI 取引を <span>手元の端末で。</span></h1>
+      <p>AI エージェントを 5 つの取引所に接続。API キーを端末に保存し、注文を送信する前にルールを確認できます。</p>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="btn btn-warning btn-lg" href="#install"><i class="bi bi-download"></i> Install TradeArk</a>
+        <a class="btn btn-outline-dark btn-lg" href="#ai-risk-control-home">機能を見る <i class="bi bi-arrow-down"></i></a>
+      </div>
+      <small><i class="bi bi-windows"></i> Windows <i class="bi bi-apple"></i> macOS <i class="bi bi-ubuntu"></i> Linux</small>
     </div>
+    <figure class="desk">
+      <figcaption><span><img src="/static/img/tradeark_logo.png" alt=""> TradeArk</span>
+      <small>サンプルデータ</small></figcaption>
+      <div class="quotes">
+        <button type="button" aria-pressed="true" data-asset="0">
+          <b>BTC<span>/USDT</span></b><strong>64,820.40</strong><em>+2.18%</em>
+        </button>
+        <button type="button" aria-pressed="false" data-asset="1">
+          <b>ETH<span>/USDT</span></b><strong>3,412.65</strong><em>+1.37%</em>
+        </button>
+        <button type="button" aria-pressed="false" data-asset="2">
+          <b>SOL<span>/USDT</span></b><strong>147.30</strong><em>−0.92%</em>
+        </button>
+      </div>
+      <div class="chart-head">
+        <strong id="pair">BTC/USDT</strong>
+        <button type="button" data-period="0" aria-pressed="false">15m</button>
+        <button type="button" data-period="1" aria-pressed="true">1h</button>
+        <button type="button" data-period="2" aria-pressed="false">4h</button>
+        <button type="button" data-period="3" aria-pressed="false">1d</button>
+      </div>
+      <svg id="sample-chart" viewBox="0 0 620 262" role="img" aria-label="サンプルデータ"></svg>
+      <div class="desk-foot"><span><i class="bi bi-shield-check"></i> AI Risk Control</span><code>127.0.0.1:38182</code></div>
+    </figure>
+  </div>
+  <div class="markets"><div class="container"><span>鍙栧紩鎵€</span>
+<b>Binance</b><b>OKX</b><b>Bybit</b><b>Bitget</b><b>Gate.io</b>  </div></div>
 </section>
-
-<section id="product-ui" class="py-5 bg-dark-gradient">
-    <div class="container">
-        <div class="skill-spotlight ui-showcase">
-            <div class="row align-items-center g-4 g-lg-5">
-                <div class="col-lg-5">
-                    <span class="badge bg-warning text-dark mb-3 px-3 py-2">Live Product UI</span>
-                    <h2 class="display-6 fw-bold mb-3">銈ゃ兂銈广儓銉笺儷鍓嶃伀TradeArk銇敾闈倰纰鸿獚銇欍倠</h2>
-                    <p class="lead text-muted mb-4">Signal Horse銇?銇儹銉笺偒銉玏eb銈ゃ兂銈裤兗銉曘偋銉笺偣銈掓彁渚涖仐銇俱仚銆傘儓銉兗銉€銉笺仺AI銈ㄣ兗銈搞偋銉炽儓銇儊銉ｃ兗銉堛伄纰鸿獚銆佸彇寮曟墍銇垏銈婃浛銇堛€併儩銈搞偡銉с兂銉绘畫楂樸伄纰鸿獚銆丄I鑷嫊鍖栥伄瀹熻銆佹墜鍕曟敞鏂囥€併儛銉冦儊鍙栧紩銇鐞嗐倰1銇ゃ伄绲卞悎鐢婚潰銇ц銇堛伨銇欍€</p>
-                    <div class="ui-showcase-metrics">
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-graph-up-arrow"></i>
-                            <span>绲勩伩杈笺伩甯傚牬銉併儯銉笺儓銇ㄣ儶銈儷銈裤偆銉犱尽鏍笺偝銉炽儐銈偣銉</span>
-                        </div>
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-collection-fill"></i>
-                            <span>銉炪儷銉併偄銈偊銉炽儓鍙栧紩銇ㄣ偣銉嗐兗銈裤偣銉戙儘銉</span>
-                        </div>
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-lightning-charge-fill"></i>
-                            <span>娉ㄦ枃鍏ュ姏銉籘P/SL銉汇儛銉冦儊銈偗銈枫儳銉炽倰涓€鐢婚潰銇</span>
-                        </div>
-                        <div class="ui-showcase-chip">
-                            <i class="bi bi-diagram-3-fill"></i>
-                            <span>AI鑷嫊鍖栥仺銉炪儷銉併偄銈偊銉炽儓銉愩儍銉佸彇寮曘伄銇熴倎銇儻銉炽偗銉儍銈彇寮曟墍銈偗銈汇偣</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7">
-                    <div class="ui-showcase-frame">
-                        <img
-                            src="/static/img/tradeark-firewall-home.png"
-                            alt="TradeArk鍙栧紩UI銇偣銈儶銉笺兂銈枫儳銉冦儓"
-                            class="img-fluid ui-showcase-image"
-                            loading="lazy"
-                        >
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <section id="ai-risk-control-home" class="py-5">
     <div class="container">
         <div class="text-center mb-5">
@@ -395,14 +336,14 @@
                     <p class="text-muted mb-2">If you prefer a scripted install into LocalAppData, use the PowerShell helper:</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">Invoke-WebRequest -Uri https://tradeark.ai/install.ps1 -OutFile "$env:TEMP\tradeark-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\tradeark-install.ps1" -Yes</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
                     <p class="text-muted mb-2">The local UI opens at:</p>
                     <div class="code-block mb-4 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">http://127.0.0.1:38182/</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -429,7 +370,7 @@
                     <p class="text-muted mb-2">銈炽優銉炽儔銉┿偆銉冲皫鍏ャ倓鐒′汉銈汇儍銉堛偄銉冦儣銇屽繀瑕併仾鍫村悎銇€?琛屻偆銉炽偣銉堛兗銉偝銉炪兂銉夈倰寮曘亶缍氥亶浣跨敤銇с亶銇俱仚锛</p>
                     <div class="code-block mb-4 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl -fsSL https://tradeark.ai/install.sh | bash -s -- --non-interactive --skip-credentials --install-service</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -442,7 +383,7 @@
                     <p class="text-muted">Run one command and Linux will download TradeArk, install it the first time, or update the existing install in place later. On first open you can keep the page public or require a username and password every time:</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl -fsSL https://tradeark.ai/install.sh | bash -s -- --non-interactive --skip-credentials --install-service</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -451,14 +392,14 @@
                     <p class="text-muted mb-2">瀹屼簡寰屻€丼ignal Horse銇屽嫊浣溿仐銇︺亜銈嬨亾銇ㄣ倰纰鸿獚銇椼仸銇忋仩銇曘亜锛</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl http://127.0.0.1:38182/health</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
                     <p class="text-muted mb-2">鍒ャ伄銉囥儛銈ゃ偣銇嬨倝Signal Horse銉氥兗銈搞倰闁嬨亸鍫村悎銇€丩inux銉曘偂銈ゃ偄銈︺偐銉笺儷銇俱仧銇偦銈儱銉儐銈ｃ偘銉兗銉椼仹TCP銉濄兗銉?8182銈掕ū鍙仐銇︺亱銈夈€佷互涓嬨伀銈偗銈汇偣銇椼仸銇忋仩銇曘亜锛</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">http://&lt;server-ip&gt;:38182/</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -472,7 +413,7 @@
                     <p class="text-muted mb-2">Linux / macOS command-line uninstall:</p>
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">curl -fsSL https://tradeark.ai/uninstall.sh | bash -s -- --non-interactive</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -480,7 +421,7 @@
                     <div class="code-block mb-3 position-relative command-copy-block">
                         <pre class="mb-0 guide-code">Invoke-WebRequest -Uri https://tradeark.ai/uninstall.ps1 -OutFile uninstall.ps1
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1 -Yes</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -491,7 +432,7 @@ curl -fsSL https://tradeark.ai/uninstall.sh | bash -s -- --non-interactive --rem
 
 # Windows
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1 -Yes -RemoveData</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -510,7 +451,7 @@ POST http://127.0.0.1:38182/cancel-order
 POST http://127.0.0.1:38182/set-tpsl
 POST http://127.0.0.1:38182/cancel-tpsl
 POST http://127.0.0.1:38182/close-all</pre>
-                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy" onclick="copyCodeBlock(this)">
+                        <button type="button" class="btn btn-sm btn-outline-warning copy-btn" title="Copy" aria-label="Copy">
                             <i class="bi bi-clipboard"></i>
                         </button>
                     </div>
@@ -601,34 +542,29 @@ POST http://127.0.0.1:38182/close-all</pre>
         </div>
         <div class="row g-4">
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>TradeArk銇屻偝銉炽償銉ャ兗銈裤兗銇偆銉炽偣銉堛兗銉仌銈屻伨銇欍亱锛</h5>
+                <details class="faq-card"><summary>TradeArk銇屻偝銉炽償銉ャ兗銈裤兗銇偆銉炽偣銉堛兗銉仌銈屻伨銇欍亱锛</summary>
                     <p class="text-muted">銇亜銆傘偆銉炽偣銉堛兗銉┿兗銇疭ignal Horse銈掋偝銉炽償銉ャ兗銈裤兗銇儉銈︺兂銉兗銉夈仐AI銉勩兗銉倓鍙栧紩銉氥兗銈搞伄銇熴倎銇儛銉冦偗銈般儵銈︺兂銉夈仹銉兗銈儷銇嫊浣溿仐缍氥亼銇俱仚銆</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>鍙栧紩鎵€銇瓵PI銈兗銇亗銇仧銇偟銉笺儛銉笺倰绲岀敱銇椼伨銇欍亱锛</h5>
+                <details class="faq-card"><summary>鍙栧紩鎵€銇瓵PI銈兗銇亗銇仧銇偟銉笺儛銉笺倰绲岀敱銇椼伨銇欍亱锛</summary>
                     <p class="text-muted">銇勩亜銇堛€侫PI銈兗銇仈鑷韩銇優銈枫兂銇暀銇俱倞銇俱仚銆係ignal Horse銇儹銉笺偒銉仹瑾伩鍙栥倞銆併儶銈偍銈广儓銈掋優銈枫兂銇嬨倝鍙栧紩鎵€銇洿鎺ラ€佷俊銇椼伨銇欍€</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>Which port does TradeArk use?</h5>
+                <details class="faq-card"><summary>Which port does TradeArk use?</summary>
                     <p class="text-muted">銉囥儠銈┿儷銉堛仹銇€丼ignal Horse銇儩銉笺儓38182銈掍娇鐢ㄣ仐銇俱仚銆傚悓銇樸優銈枫兂銇ttp://127.0.0.1:38182/銈掗枊銇勩仸銇忋仩銇曘亜銆傚垾銇甃inux銉囥儛銈ゃ偣銇嬨倝銈偗銈汇偣銇欍倠鍫村悎銇€併伨銇氥儠銈°偆銈偊銈┿兗銉仹銇濄伄銉濄兗銉堛倰闁嬨亜銇︺亸銇犮仌銇勩€</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>Can I protect the local Web UI with a password?</h5>
+                <details class="faq-card"><summary>Can I protect the local Web UI with a password?</summary>
                     <p class="text-muted">Yes. The first time you open TradeArk, it can stay public or require a username and password for every visit. Later you can switch modes from Settings &gt; Web UI Access, or reset the password from the packaged binary with the web-ui set-password command.</p>
-                </div>
+                </details>
             </div>
             <div class="col-lg-6">
-                <div class="faq-card h-100">
-                    <h5>AI鍙栧紩銈掓湁鍔广伀銇欍倠闅涖伄瀹夊叏瀵剧瓥銇紵</h5>
+                <details class="faq-card"><summary>AI鍙栧紩銈掓湁鍔广伀銇欍倠闅涖伄瀹夊叏瀵剧瓥銇紵</summary>
                     <p class="text-muted">銉囥儮銉兗銉夈亱銈夊銈併€佸疅娉ㄦ枃銇伅鎵嬪嫊纰鸿獚銈掔董鎸併仐銆丄I銇儵銈ゃ儢鍙栧紩銈掕ū鍙仚銈嬪墠銇儸銉愩儸銉冦偢銇ㄣ儶銈广偗鍒堕檺銈掕ō瀹氥仐銇︺亸銇犮仌銇勩€</p>
-                </div>
+                </details>
             </div>
         </div>
     </div>
@@ -644,7 +580,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/openclaw-favicon.png" alt="OpenClaw" class="platform-logo-image platform-logo-image--openclaw">
+                        <img src="/static/img/platforms/openclaw-official.svg" alt="OpenClaw" class="platform-logo-image platform-logo-image--openclaw">
                     </div>
                     <h5 class="mb-2">OpenClaw</h5>
                     <p class="text-muted mb-0">銉兗銈儷銈ㄣ兗銈搞偋銉炽儓銉兗銈儠銉兗銇彇寮曟墍銈偗銈汇偣銆佹敞鏂囧疅琛屻€佸彇寮曡嚜鍕曞寲銇仧銈併伀Signal Horse銈掑懠銇冲嚭銇涖伨銇欍€</p>
@@ -653,7 +589,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/claude-code.png" alt="Claude Code" class="platform-logo-image platform-logo-image--claude">
+                        <img src="/static/img/platforms/claude-code-official.png" alt="Claude Code" class="platform-logo-image platform-logo-image--claude">
                     </div>
                     <h5 class="mb-2">Claude Code</h5>
                     <p class="text-muted mb-0">Claude Code銈掋儶銈点兗銉併€佹墜鍕曞疅琛屻€佽嚜鍕曞寲銉兗銈儠銉兗銇仧銈併伄銉兗銈儷鍙栧紩銈炽儜銈ゃ儹銉冦儓銇ㄣ仐銇︿娇鐢ㄣ仐銇︺亸銇犮仌銇勩€</p>
@@ -662,7 +598,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/codex.svg" alt="Codex" class="platform-logo-image platform-logo-image--codex">
+                        <img src="/static/img/platforms/codex-official.png" alt="Codex" class="platform-logo-image platform-logo-image--codex">
                     </div>
                     <h5 class="mb-2">Codex</h5>
                     <p class="text-muted mb-0">Codex銇疭ignal Horse銈掓殫鍙疯硣鐢ｃ儶銈点兗銉併€佹敞鏂囧疅琛屻€丄I鍙栧紩鑷嫊鍖栥伄銇熴倎銇儹銉笺偒銉彇寮曘偛銉笺儓銈︺偋銈ゃ仺銇椼仸浣跨敤銇с亶銇俱仚銆</p>
@@ -671,7 +607,7 @@ POST http://127.0.0.1:38182/close-all</pre>
             <div class="col-md-6 col-lg-3">
                 <div class="step-card h-100 text-center software-platform-card">
                     <div class="platform-logo-badge" aria-hidden="true">
-                        <img src="/static/img/platforms/opencode.png" alt="OpenCode" class="platform-logo-image platform-logo-image--opencode">
+                        <img src="/static/img/platforms/opencode-official.svg" alt="OpenCode" class="platform-logo-image platform-logo-image--opencode">
                     </div>
                     <h5 class="mb-2">OpenCode</h5>
                     <p class="text-muted mb-0">OpenCode銇仼銇優銉儊銈ㄣ兗銈搞偋銉炽儓銉┿兂銈裤偆銉犮伅Signal Horse銈掗€氥仒銇︽殫鍙烽€氳波鍙栧紩鎵€銇搷浣溿倰绲卞悎銇с亶銇俱仚銆</p>
@@ -706,11 +642,11 @@ POST http://127.0.0.1:38182/close-all</pre>
                 <div class="col-md-2 mb-4">
                     <h6>鍙栧紩鎵€</h6>
                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-muted">OKX</a></li>
-                        <li><a href="#" class="text-muted">Binance</a></li>
-                        <li><a href="#" class="text-muted">Bitget</a></li>
-                        <li><a href="#" class="text-muted">Gate.io</a></li>
-                        <li><a href="#" class="text-muted">Bybit</a></li>
+                        <li><span class="text-muted">OKX</span></li>
+                        <li><span class="text-muted">Binance</span></li>
+                        <li><span class="text-muted">Bitget</span></li>
+                        <li><span class="text-muted">Gate.io</span></li>
+                        <li><span class="text-muted">Bybit</span></li>
                     </ul>
                 </div>
                 <div class="col-md-4 mb-4">
@@ -735,8 +671,5 @@ POST http://127.0.0.1:38182/close-all</pre>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JS (cache busted) -->
-    <script src="/static/js/main.js?v=20260628-copy"></script>
-    
-</body>
+<script src="/static/js/studio.js"></script></body>
 </html>
